@@ -2,17 +2,17 @@
 
 # FeiHou-Ai-Studio
 
-花果山AI灵境坊 Windows / macOS 客户端的安装包、更新包、版本清单与说明。当前版本：**`3.0.0`**
+花果山AI灵境坊 Windows / macOS 客户端的安装包、更新包、版本清单与说明。当前版本：**`3.5.0`**
 
-## 📥 下载完整安装包（3.0.0）
+## 📥 下载完整安装包（3.5.0）
 
 三个地址是同一个文件，任选一个能下载的即可：
 
-- 🐙 [GitHub 下载](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/download/v3.0.0/FeiHou-Windows-3.0.0-full.zip)
-- ☁️ [Cloudflare R2 下载](https://img.fei-hou.net/lingjing-updates/windows/full/FeiHou-Windows-3.0.0-full.zip)
-- 🚀 [香港服务器下载](https://auth.fei-hou.net/updates/windows/full/FeiHou-Windows-3.0.0-full.zip)
+- 🐙 [GitHub 下载](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/download/v3.5.0/FeiHou-Windows-3.5.0-full.zip)
+- ☁️ [Cloudflare R2 下载](https://img.fei-hou.net/lingjing-updates/windows/full/FeiHou-Windows-3.5.0-full.zip)
+- 🚀 [香港服务器下载](https://auth.fei-hou.net/updates/windows/full/FeiHou-Windows-3.5.0-full.zip)
 
-文件名 `FeiHou-Windows-3.0.0-full.zip`，约 74 MiB，SHA-256：`fcd9ad08f5376d40cfad8e610cbe613399bb1ef95cdf21e29442f2a4dcf71cb2`
+文件名 `FeiHou-Windows-3.5.0-full.zip`，约 74 MiB，SHA-256：`8e0291c3e36715ee66956d03c5bb810b074c9d24b0793e5942b840728937ab94`
 
 > ⚠️ **2.1.0 以下的旧版本（如 1.6.7、1.x、2.0.0）建议直接下载上面的完整包，替换旧版客户端。** 步骤见下方「从旧版客户端换成新版」。
 
@@ -52,23 +52,21 @@ GitHub 自动生成的 Source code ZIP/TAR 是发布说明仓库，不是客户�
 
 ## 在线更新
 
-- 1.1.4 及以上的客户端都可以在线更新：打开启动器的更新面板，检查更新、下载并安装，会自动选择 Cloudflare R2、香港服务器或 GitHub 线路。
-- 也可以从 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/latest) 下载 `FeiHou-Windows-3.0.0-update.zip`，在启动器更新面板中选择本地更新包安装。更新包不能作为独立安装包运行，也不要手动解压到程序目录。
+- 2.0.0 及以上的客户端都可以在线更新（2.0.0 以下请下载上面的完整包替换）：打开启动器的更新面板，检查更新、下载并安装，会自动选择 Cloudflare R2、香港服务器或 GitHub 线路。
+- 也可以从 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/latest) 下载 `FeiHou-Windows-3.5.0-update.zip`，在启动器更新面板中选择本地更新包安装。更新包不能作为独立安装包运行，也不要手动解压到程序目录。
 - 更新会保留 API 配置、模型列表、画布、素材和生成结果。安装后请完全退出客户端（含托盘）再重新打开。
 
-## 3.0.0 更新内容
+## 3.5.0 更新内容
 
-- **全新首页**：顶部是 Agent 输入框，说需求就能新建画布开工；下面是创作灵感和全部技能。
-- **画布 Agent 停靠右侧**：能建节点、选模型、设比例和时长、修改和删除节点、自动打组排版；可以添加自己的本地 Agent（OpenAI 兼容接口）。
-- **技能与插件页**：电商组图、SKU 换色、KOC 种草、详情页、产品广告、电商海报等电商技能；小肥猴的 H3、舞蹈、数字人、MV 技能；以及上百个创作技能。
-- **API 站功能在客户端里原生可用**：AI 工作室（视频导演、视频复刻、动作迁移、短剧、MV、舞台等）、AI 工具箱、音频、账号与充值、发现。
-- **新模型**：MAGI-2（国内 / 海外版）；MiniMax H3 小肥猴 V8 版、小肥猴版人物替换 / 动作迁移（每次 ¥0.35）；H3 金鱼特调改名「特调版」。
-- **模型菜单**：改成「品牌 | 模型」两栏并标出价格；图像模型按 OpenAI、Google、阿里、字节排序。
-- **界面**：新标题栏、新启动图标；浅色主题底色加深；拖动窗口不再卡顿。
-- **画布**：新节点自动打组且组框不会被撑破；点节点不再变形；组内节点更紧凑并显示连线；节点下的输入框缩放有上下限；右键「替换媒体」。
-- **反馈**改用 API 站工单系统，提交后提示成功或失败，可以查看客服回复。
+- **新增「tela Studio」栏目**：接入小肥猴 H3-tela Studio 程序包，用本机显卡运行 MiniMax H3、不扣费。程序包装在画布文件夹里会自动找到，也可以在栏目里选择程序包所在文件夹；程序包可以单独使用，也可以在画布里用。
+- **新增 RH 应用「MiniMax H3 小肥猴数字人」**：人物图 + 音频生成口播视频。
+- **新增模型**：FLUX 3.1、Recraft、PixVerse、Vivix、海螺 H3 国内版、海螺 2.3、MiniMax H3 开源版、FLUX 3 Video、Vidu Q3 AD、谷歌 OMNI Flash 低价版等；Wan 3.0 补齐图生 / 参考生。
+- **视频价格按所选模式估算**：全能参考、首尾帧不再按文生视频估价。
+- **分镜节点**同时生成的数量上限改为 10。
+- **排队改进**：显示前面还有几个任务和预计时间，区分「排队中 / 生成中」；任务被取消后不再一直显示生成中；重启客户端时取消还没开始的排队。
+- **外部 Agent（MCP）**可以使用更多画布功能。
 
-2.9.0 及更早的更新内容见 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases)。
+3.4.0 及更早的更新内容见 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases)。
 
 ## 安全
 
