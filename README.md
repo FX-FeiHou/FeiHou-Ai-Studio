@@ -2,17 +2,17 @@
 
 # FeiHou-Ai-Studio
 
-花果山AI灵境坊 Windows / macOS 客户端的安装包、更新包、版本清单与说明。当前版本：**`3.5.0`**
+花果山AI灵境坊 Windows / macOS 客户端的安装包、更新包、版本清单与说明。当前版本：**`3.7.0`**
 
-## 📥 下载完整安装包（3.5.0）
+## 📥 下载完整安装包（3.7.0）
 
 三个地址是同一个文件，任选一个能下载的即可：
 
-- 🐙 [GitHub 下载](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/download/v3.5.0/FeiHou-Windows-3.5.0-full.zip)
-- ☁️ [Cloudflare R2 下载](https://img.fei-hou.net/lingjing-updates/windows/full/FeiHou-Windows-3.5.0-full.zip)
-- 🚀 [香港服务器下载](https://auth.fei-hou.net/updates/windows/full/FeiHou-Windows-3.5.0-full.zip)
+- 🐙 [GitHub 下载](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/download/v3.7.0/FeiHou-Windows-3.7.0-full.zip)
+- ☁️ [Cloudflare R2 下载](https://img.fei-hou.net/lingjing-updates/windows/full/FeiHou-Windows-3.7.0-full.zip)
+- 🚀 [香港服务器下载](https://auth.fei-hou.net/updates/windows/full/FeiHou-Windows-3.7.0-full.zip)
 
-文件名 `FeiHou-Windows-3.5.0-full.zip`，约 74 MiB，SHA-256：`8e0291c3e36715ee66956d03c5bb810b074c9d24b0793e5942b840728937ab94`
+文件名 `FeiHou-Windows-3.7.0-full.zip`，约 74 MiB，SHA-256：`a8d1c2f0a27eae240315b3b05b2668d59c7856a5ff2fc6f5f67ff5d04b4502d1`
 
 > ⚠️ **2.1.0 以下的旧版本（如 1.6.7、1.x、2.0.0）建议直接下载上面的完整包，替换旧版客户端。** 步骤见下方「从旧版客户端换成新版」。
 
@@ -53,20 +53,21 @@ GitHub 自动生成的 Source code ZIP/TAR 是发布说明仓库，不是客户�
 ## 在线更新
 
 - 2.0.0 及以上的客户端都可以在线更新（2.0.0 以下请下载上面的完整包替换）：打开启动器的更新面板，检查更新、下载并安装，会自动选择 Cloudflare R2、香港服务器或 GitHub 线路。
-- 也可以从 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/latest) 下载 `FeiHou-Windows-3.5.0-update.zip`，在启动器更新面板中选择本地更新包安装。更新包不能作为独立安装包运行，也不要手动解压到程序目录。
+- 也可以从 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/latest) 下载 `FeiHou-Windows-3.7.0-update.zip`，在启动器更新面板中选择本地更新包安装。更新包不能作为独立安装包运行，也不要手动解压到程序目录。
 - 更新会保留 API 配置、模型列表、画布、素材和生成结果。安装后请完全退出客户端（含托盘）再重新打开。
 
-## 3.5.0 更新内容
+## 3.7.0 更新内容
 
-- **新增「tela Studio」栏目**：接入小肥猴 H3-tela Studio 程序包，用本机显卡运行 MiniMax H3、不扣费。程序包装在画布文件夹里会自动找到，也可以在栏目里选择程序包所在文件夹；程序包可以单独使用，也可以在画布里用。
-- **新增 RH 应用「MiniMax H3 小肥猴数字人」**：人物图 + 音频生成口播视频。
-- **新增模型**：FLUX 3.1、Recraft、PixVerse、Vivix、海螺 H3 国内版、海螺 2.3、MiniMax H3 开源版、FLUX 3 Video、Vidu Q3 AD、谷歌 OMNI Flash 低价版等；Wan 3.0 补齐图生 / 参考生。
-- **视频价格按所选模式估算**：全能参考、首尾帧不再按文生视频估价。
-- **分镜节点**同时生成的数量上限改为 10。
-- **排队改进**：显示前面还有几个任务和预计时间，区分「排队中 / 生成中」；任务被取消后不再一直显示生成中；重启客户端时取消还没开始的排队。
-- **外部 Agent（MCP）**可以使用更多画布功能。
+- **新增模型**：FLUX 3.1 Video、Wan 2.7 Spicy、Seedance 2.0 / 2.5 满血折扣版、MiniMax H3 人物替换 Fast（按次）、Nano Banana 3 低价版。
+- **图片 / 视频工具**：「图层分离」可以选 Nano Banana 3 拆分，拆出的每一层都会放进节点；视频工具新增「去字幕水印」和「镜头切分」。
+- **灵境 Agent 新增 10 个对话模型**：GPT-6.3 Astra、GLM 5.4、混元 4、Muse Ember、Nemotron、Ergo、Inkling、Solar 等。
+- **网站公告**：打开客户端时显示网站的最新公告（带动画），公告先于更新提示弹出。
+- **小肥猴数字人**：参考音色改为可选。
+- **制作包**：换了图片但文件名没变时，「重新载入」也能换上新图。
+- **修复**：图层分离以前实际跑成了图生图；画布列表里混进影视工坊项目；模型菜单「跟随批量」点了没反应；H3 参考音频超过 15 秒被拒（现在自动截取开头）。
+- **下架**：HappyWan 海外（宽审核）版已被站点下架，菜单里同步去掉。
 
-3.4.0 及更早的更新内容见 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases)。
+3.6.0 及更早的更新内容见 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases)。
 
 ## 安全
 
