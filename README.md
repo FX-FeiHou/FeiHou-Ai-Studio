@@ -2,17 +2,17 @@
 
 # FeiHou-Ai-Studio
 
-花果山AI灵境坊 Windows / macOS 客户端的安装包、更新包、版本清单与说明。当前版本：**`4.0.0`**
+花果山AI灵境坊 Windows / macOS 客户端的安装包、更新包、版本清单与说明。当前版本：**`4.1.0`**
 
-## 📥 下载完整安装包（4.0.0）
+## 📥 下载完整安装包（4.1.0）
 
 三个地址是同一个文件，任选一个能下载的即可：
 
-- 🐙 [GitHub 下载](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/download/v4.0.0/FeiHou-Windows-4.0.0-full.zip)
-- ☁️ [Cloudflare R2 下载](https://img.fei-hou.net/lingjing-updates/windows/full/FeiHou-Windows-4.0.0-full.zip)
-- 🚀 [香港服务器下载](https://auth.fei-hou.net/updates/windows/full/FeiHou-Windows-4.0.0-full.zip)
+- 🐙 [GitHub 下载](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/download/v4.1.0/FeiHou-Windows-4.1.0-full.zip)
+- ☁️ [Cloudflare R2 下载](https://img.fei-hou.net/lingjing-updates/windows/full/FeiHou-Windows-4.1.0-full.zip)
+- 🚀 [香港服务器下载](https://auth.fei-hou.net/updates/windows/full/FeiHou-Windows-4.1.0-full.zip)
 
-文件名 `FeiHou-Windows-4.0.0-full.zip`，约 74 MiB，SHA-256：`75f85612523a4c561675d9af973ab45a31a3a1e96fcaa2460cc663146a20fd04`
+文件名 `FeiHou-Windows-4.1.0-full.zip`，约 74 MiB，SHA-256：`a62675f7ca42fdc34905fad397ba710f62b51ed4fd4626f0161613217426fce7`
 
 > ⚠️ **2.1.0 以下的旧版本（如 1.6.7、1.x、2.0.0）建议直接下载上面的完整包，替换旧版客户端。** 步骤见下方「从旧版客户端换成新版」。
 
@@ -53,17 +53,18 @@ GitHub 自动生成的 Source code ZIP/TAR 是发布说明仓库，不是客户�
 ## 在线更新
 
 - 2.0.0 及以上的客户端都可以在线更新（2.0.0 以下请下载上面的完整包替换）：打开启动器的更新面板，检查更新、下载并安装，会自动选择 Cloudflare R2、香港服务器或 GitHub 线路。
-- 也可以从 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/latest) 下载 `FeiHou-Windows-4.0.0-update.zip`，在启动器更新面板中选择本地更新包安装。更新包不能作为独立安装包运行，也不要手动解压到程序目录。
+- 也可以从 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/latest) 下载 `FeiHou-Windows-4.1.0-update.zip`，在启动器更新面板中选择本地更新包安装。更新包不能作为独立安装包运行，也不要手动解压到程序目录。
 - 更新会保留 API 配置、模型列表、画布、素材和生成结果。安装后请完全退出客户端（含托盘）再重新打开。
 
-## 4.0.0 更新内容
+## 4.1.0 更新内容
 
-- **制作包导入分开「无限画布 / 影视工坊」**：说了导入工坊就直接进工坊，不再先进画布；没说导入哪里时，由客户端弹窗询问，所有 Agent（Claude Code、Codex、内置灵境 Agent 等）都一样。
-- **首页灵境 Agent 先选去处**：发出需求前先选在哪里做——无限画布、影视工坊，或其他应用（工作室、AI 工具箱、tela Studio）。
-- **影视工坊里也能用 Agent**：项目顶部栏新增「Agent」按钮；在影视项目里让 Agent 导入制作包，默认导进当前项目。
-- **修正视频参考素材数量**：Seedance 多模态以前只发前 2 张参考图，现在按模型上限发（2.5 / 2.6 标准版最多 30 张图、10 段视频、10 段音频，Flash 10 / 5 / 5，2.0 为 9 / 3 / 3）；Seedance 2.6 特价版的参考视频、音频现在会发出去；超出上限会直接提示，不再悄悄丢掉。
+- **模型菜单按新旧排序**：每个品牌里版本号最大的排最上面；API 站上的新模型会自动出现并排好位置。画布、分镜、Agent、在线生图、GPT 对话、各工作室统一。
+- **折扣标签**：可灵 4.5、Seedance 2.6、HappyWan 在模型菜单里带「折扣」标签。
+- **分辨率、时长改为滑杆**：画布视频节点时长 1–60 秒，也可以手动输入；选到模型不支持的值会红字提示支持范围。
+- **运行前检查**：模型不支持当前模式（比如只支持首尾帧却选了全能参考）、参考素材太多、时长或分辨率不对时，弹框说明并建议换哪个模式，可一键切换。
+- **规格更正**：可灵 4.5 最短时长为 4 秒，HappyWan 增加 4K。
 
-3.9.0 及更早的更新内容见 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases)。
+4.0.0 及更早的更新内容见 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases)。
 
 ## 安全
 
