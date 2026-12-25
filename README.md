@@ -2,17 +2,17 @@
 
 # FeiHou-Ai-Studio
 
-花果山AI灵境坊 Windows / macOS 客户端的安装包、更新包、版本清单与说明。当前版本：**`4.1.0`**
+花果山AI灵境坊 Windows / macOS 客户端的安装包、更新包、版本清单与说明。当前版本：**`4.2.0`**
 
-## 📥 下载完整安装包（4.1.0）
+## 📥 下载完整安装包（4.2.0）
 
 三个地址是同一个文件，任选一个能下载的即可：
 
-- 🐙 [GitHub 下载](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/download/v4.1.0/FeiHou-Windows-4.1.0-full.zip)
-- ☁️ [Cloudflare R2 下载](https://img.fei-hou.net/lingjing-updates/windows/full/FeiHou-Windows-4.1.0-full.zip)
-- 🚀 [香港服务器下载](https://auth.fei-hou.net/updates/windows/full/FeiHou-Windows-4.1.0-full.zip)
+- 🐙 [GitHub 下载](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/download/v4.2.0/FeiHou-Windows-4.2.0-full.zip)
+- ☁️ [Cloudflare R2 下载](https://img.fei-hou.net/lingjing-updates/windows/full/FeiHou-Windows-4.2.0-full.zip)
+- 🚀 [香港服务器下载](https://auth.fei-hou.net/updates/windows/full/FeiHou-Windows-4.2.0-full.zip)
 
-文件名 `FeiHou-Windows-4.1.0-full.zip`，约 74 MiB，SHA-256：`a62675f7ca42fdc34905fad397ba710f62b51ed4fd4626f0161613217426fce7`
+文件名 `FeiHou-Windows-4.2.0-full.zip`，约 74 MiB，SHA-256：`ddd2238e0a489733388e28763e6b13ea359c39d46d42aad942e398726077416b`
 
 > ⚠️ **2.1.0 以下的旧版本（如 1.6.7、1.x、2.0.0）建议直接下载上面的完整包，替换旧版客户端。** 步骤见下方「从旧版客户端换成新版」。
 
@@ -53,18 +53,18 @@ GitHub 自动生成的 Source code ZIP/TAR 是发布说明仓库，不是客户�
 ## 在线更新
 
 - 2.0.0 及以上的客户端都可以在线更新（2.0.0 以下请下载上面的完整包替换）：打开启动器的更新面板，检查更新、下载并安装，会自动选择 Cloudflare R2、香港服务器或 GitHub 线路。
-- 也可以从 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/latest) 下载 `FeiHou-Windows-4.1.0-update.zip`，在启动器更新面板中选择本地更新包安装。更新包不能作为独立安装包运行，也不要手动解压到程序目录。
+- 也可以从 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases/latest) 下载 `FeiHou-Windows-4.2.0-update.zip`，在启动器更新面板中选择本地更新包安装。更新包不能作为独立安装包运行，也不要手动解压到程序目录。
 - 更新会保留 API 配置、模型列表、画布、素材和生成结果。安装后请完全退出客户端（含托盘）再重新打开。
 
-## 4.1.0 更新内容
+## 4.2.0 更新内容
 
-- **模型菜单按新旧排序**：每个品牌里版本号最大的排最上面；API 站上的新模型会自动出现并排好位置。画布、分镜、Agent、在线生图、GPT 对话、各工作室统一。
-- **折扣标签**：可灵 4.5、Seedance 2.6、HappyWan 在模型菜单里带「折扣」标签。
-- **分辨率、时长改为滑杆**：画布视频节点时长 1–60 秒，也可以手动输入；选到模型不支持的值会红字提示支持范围。
-- **运行前检查**：模型不支持当前模式（比如只支持首尾帧却选了全能参考）、参考素材太多、时长或分辨率不对时，弹框说明并建议换哪个模式，可一键切换。
-- **规格更正**：可灵 4.5 最短时长为 4 秒，HappyWan 增加 4K。
+- **MV 制作包接通本机 Easy H3**：导入后自动找到歌曲，按每个镜头的时间段切歌，使用 mp3 原声，并对齐镜头时长。以前导入的画布点一次「重新载入」即可补上歌曲。只用于本机 Easy H3，在线模型不变；接续镜头需要 ffmpeg。
+- **生成素材按日期存放**：图片、视频、音频保存在生成目录的「年-月-日」文件夹里，文件名为日期 + 时间 + 序号。以前的文件不会移动。
+- **工作室作品自动保存**：六个工作室生成的作品会自动存一份到本机生成目录。
+- **制作包导入更安静**：Agent 导入制作包时不再弹窗、不切换页面；修改后的制作包可以在原位置更新。
+- **修复**：客户端最小化时，Agent 不再误报「客户端没有打开」。
 
-4.0.0 及更早的更新内容见 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases)。
+4.1.0 及更早的更新内容见 [Releases](https://github.com/FX-FeiHou/FeiHou-Ai-Studio/releases)。
 
 ## 安全
 
